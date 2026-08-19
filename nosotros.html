@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiénes Somos | GothVamp - Historia, Manifiesto & Misión</title>
+  <meta name="description" content="Conoce la historia, misión, visión, manifiesto y el proceso de creación artesanal de GothVamp. Alta costura gótica con alma victoriana.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Gothic CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       NAVBAR
+       ========================================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top goth-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/logo/logo-gothvamp.svg" alt="GothVamp Logo" height="48">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGothContent" aria-controls="navbarGothContent" aria-expanded="false" aria-label="Navegación Móvil">
+        <i class="bi bi-list fs-2"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarGothContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="nosotros.html">Quiénes Somos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="productos.html">Productos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contáctanos</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <button class="nav-icon-btn" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" title="Buscar">
+            <i class="bi bi-search"></i>
+          </button>
+          <a href="productos.html" class="nav-icon-btn" title="Lista de Deseos">
+            <i class="bi bi-heart"></i>
+          </a>
+          <button class="nav-icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" title="Cripta de Compras">
+            <i class="bi bi-bag"></i>
+            <span class="nav-badge" id="cartBadge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       SUBPAGE HERO
+       ========================================================================== -->
+  <header class="subpage-hero">
+    <div class="container">
+      <span class="section-badge">
+        <i class="bi bi-moon-stars"></i> Nuestro Legado & Filosofía
+      </span>
+      <h1 class="font-brand text-uppercase mb-3">Quiénes Somos</h1>
+      <div class="gothic-divider"><i class="bi bi-crosshair2"></i></div>
+      <p class="lead text-secondary mx-auto" style="max-width: 700px;">
+        Forjando la alta costura de la oscuridad desde los cimientos del romanticismo victoriano, la arquitectura de catedrales y la libertad de la subcultura gótica.
+      </p>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       MANIFIESTO DE MARCA
+       ========================================================================== -->
+  <section class="py-5 bg-void">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="position-relative">
+            <img src="assets/images/hero_gothvamp.jpg" alt="Manifiesto GothVamp" class="img-fluid rounded border border-danger border-opacity-25 shadow-lg">
+            <div class="position-absolute bottom-0 end-0 bg-dark p-3 m-3 rounded border border-danger border-opacity-50 text-center shadow">
+              <span class="text-crimson font-brand fs-4 d-block">MMXXVI</span>
+              <small class="text-secondary text-uppercase tracking-wider">Alta Costura Eterna</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="manifesto-box">
+            <span class="section-badge mb-3">
+              <i class="bi bi-feather"></i> El Grimorio
+            </span>
+            <h2 class="font-heading mb-3">El Manifiesto de las Sombras</h2>
+            <p class="font-serif fs-5 text-light fst-italic mb-4" style="line-height: 1.8;">
+              "No creamos ropa para encajar en el mundo diurno; diseñamos armaduras de seda, terciopelo y acero para aquellos que respiran al ponerse el sol."
+            </p>
+            <p class="text-secondary mb-3">
+              En una época dominada por la moda rápida desechable y la uniformidad monótona, en <strong>GothVamp</strong> reivindicamos el misterio, la melancolía victoriana y el poder transformador del negro. Cada una de nuestras prendas es un testamento de individualidad rebelde.
+            </p>
+            <p class="text-secondary mb-0">
+              Creemos que la verdadera elegancia no teme a la penumbra: la abraza como su lienzo más sagrado.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MISIÓN Y VISIÓN
+       ========================================================================== -->
+  <section class="py-5 bg-surface">
+    <div class="container py-4">
+      <div class="row g-4">
+        <!-- Misión -->
+        <div class="col-md-6">
+          <div class="goth-card p-4 p-lg-5 h-100">
+            <div class="contact-icon-box">
+              <i class="bi bi-compass-fill"></i>
+            </div>
+            <h3 class="font-heading text-light mb-3">Nuestra Misión</h3>
+            <p class="text-secondary">
+              Concebir, patronar y confeccionar indumentaria gótica y corsetería de alta gama con los más rigurosos estándares artesanales, fusionando la estética del romanticismo oscuro decimonónico con materiales éticos, sostenibles y 100% libres de crueldad animal.
+            </p>
+            <p class="text-secondary mb-0">
+              Buscamos empoderar a nuestra comunidad global proporcionando piezas atemporales que trasciendan generaciones y temporadas efímeras.
+            </p>
+          </div>
+        </div>
+
+        <!-- Visión -->
+        <div class="col-md-6">
+          <div class="goth-card p-4 p-lg-5 h-100">
+            <div class="contact-icon-box">
+              <i class="bi bi-eye-fill"></i>
+            </div>
+            <h3 class="font-heading text-light mb-3">Nuestra Visión</h3>
+            <p class="text-secondary">
+              Consolidarnos como el epicentro global indiscutible de la moda obscura y la alta costura gótica internacional, siendo un referente de vanguardia estética en pasarelas, cinematografía y arte contemporáneo.
+            </p>
+            <p class="text-secondary mb-0">
+              Aspiramos a que cada rincón del planeta reconozca a GothVamp como el símbolo supremo de la sofisticación nocturna y la libertad de expresión personal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       VALORES DE LA MARCA
+       ========================================================================== -->
+  <section class="py-5 bg-void">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="section-badge">
+          <i class="bi bi-gem"></i> Pilares Inquebrantables
+        </span>
+        <h2 class="font-heading">Valores de GothVamp</h2>
+        <div class="gothic-divider"><i class="bi bi-shield-shaded"></i></div>
+        <p class="text-secondary mx-auto" style="max-width: 600px;">
+          Nuestros principios forjados en hierro guían cada puntada, diseño y relación con nuestra legión.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Valor 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="goth-card p-4 text-center">
+            <div class="contact-icon-box mx-auto mb-3">
+              <i class="bi bi-fingerprint"></i>
+            </div>
+            <h5 class="text-light mb-2">Autenticidad Obscura</h5>
+            <p class="small text-secondary mb-0">
+              Diseños fieles a la raíz de la subcultura gótica, sin diluir nuestra identidad por tendencias comerciales pasajeras.
+            </p>
+          </div>
+        </div>
+
+        <!-- Valor 2 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="goth-card p-4 text-center">
+            <div class="contact-icon-box mx-auto mb-3">
+              <i class="bi bi-leaf-fill"></i>
+            </div>
+            <h5 class="text-light mb-2">Ética Cruelty-Free</h5>
+            <p class="small text-secondary mb-0">
+              Respeto absoluto por la vida animal utilizando cueros sintéticos de grado aeroespacial y sedas botánicas de alta resistencia.
+            </p>
+          </div>
+        </div>
+
+        <!-- Valor 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="goth-card p-4 text-center">
+            <div class="contact-icon-box mx-auto mb-3">
+              <i class="bi bi-hourglass-split"></i>
+            </div>
+            <h5 class="text-light mb-2">Elegancia Atemporal</h5>
+            <p class="small text-secondary mb-0">
+              Prendas concebidas para durar décadas, con varillas de acero inoxidable y costuras dobles reforzadas contra el desgaste.
+            </p>
+          </div>
+        </div>
+
+        <!-- Valor 4 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="goth-card p-4 text-center">
+            <div class="contact-icon-box mx-auto mb-3">
+              <i class="bi bi-people-fill"></i>
+            </div>
+            <h5 class="text-light mb-2">Comunidad Inclusiva</h5>
+            <p class="small text-secondary mb-0">
+              Diversidad total de tallas, géneros e identidades. La noche abraza a todos los que sienten su llamado sin excepción.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROCESO DE CREACIÓN ARTESANAL
+       ========================================================================== -->
+  <section class="py-5 bg-surface border-top border-bottom border-dark">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="section-badge">
+          <i class="bi bi-tools"></i> El Ritual del Taller
+        </span>
+        <h2 class="font-heading">Nuestro Proceso de Creación</h2>
+        <div class="gothic-divider"><i class="bi bi-scissors"></i></div>
+        <p class="text-secondary mx-auto" style="max-width: 600px;">
+          Cada reliquia pasa por cuatro fases sacramentales antes de abandonar nuestro taller hacia tus manos.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Paso 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="timeline-step">
+            <div class="step-num">01</div>
+            <h5 class="text-light mb-2">Inspiración Sacra</h5>
+            <p class="small text-secondary mb-0">
+              Estudio de la arquitectura gótica medieval, literatura de vampiros del siglo XIX y pinturas del claroscuro barroco para crear el concepto de la colección.
+            </p>
+          </div>
+        </div>
+
+        <!-- Paso 2 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="timeline-step">
+            <div class="step-num">02</div>
+            <h5 class="text-light mb-2">Patronaje Anatómico</h5>
+            <p class="small text-secondary mb-0">
+              Corte y diseño de patrones ergonómicos que esculpen la cintura, realzan el busto y proporcionan total libertad de movimiento sin comprometer la postura.
+            </p>
+          </div>
+        </div>
+
+        <!-- Paso 3 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="timeline-step">
+            <div class="step-num">03</div>
+            <h5 class="text-light mb-2">Selección Noble</h5>
+            <p class="small text-secondary mb-0">
+              Fusión de terciopelos de alto gramaje, encajes guipur franceses, herrajes de fundición oscura y varillas de acero de espiral templado.
+            </p>
+          </div>
+        </div>
+
+        <!-- Paso 4 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="timeline-step">
+            <div class="step-num">04</div>
+            <h5 class="text-light mb-2">Confección Manual</h5>
+            <p class="small text-secondary mb-0">
+              Costura milimétrica en nuestras máquinas de precisión y ensamblado a mano de pedrería de rubí sintético y ojales reforzados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       EL AQUELARRE DE DISEÑO (EQUIPO)
+       ========================================================================== -->
+  <section class="py-5 bg-void">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="section-badge">
+          <i class="bi bi-stars"></i> Mentes Maestras
+        </span>
+        <h2 class="font-heading">El Aquelarre Creativo</h2>
+        <div class="gothic-divider"><i class="bi bi-moon"></i></div>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Diseñadora 1 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="goth-card text-center p-4">
+            <div class="mb-3 mx-auto" style="width: 120px; height: 120px; border-radius: 50%; overflow: hidden; border: 2px solid var(--crimson-glow);">
+              <img src="assets/images/hero_gothvamp.jpg" class="w-100 h-100 object-fit-cover" alt="Morgana LeFay">
+            </div>
+            <h5 class="text-light mb-1">Morgana Ravenshade</h5>
+            <span class="text-crimson small fw-bold text-uppercase d-block mb-3">Directora de Alta Costura</span>
+            <p class="small text-secondary mb-0">
+              Especialista en corsetería victoriana y patronaje histórico con más de 14 años liderando pasarelas alternativas en Londres y Leipzig.
+            </p>
+          </div>
+        </div>
+
+        <!-- Diseñador 2 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="goth-card text-center p-4">
+            <div class="mb-3 mx-auto" style="width: 120px; height: 120px; border-radius: 50%; overflow: hidden; border: 2px solid var(--crimson-glow);">
+              <img src="assets/images/runway_show.jpg" class="w-100 h-100 object-fit-cover" alt="Lord Byron">
+            </div>
+            <h5 class="text-light mb-1">Dorian Vane</h5>
+            <span class="text-crimson small fw-bold text-uppercase d-block mb-3">Maestro de Abrigos & Cuero</span>
+            <p class="small text-secondary mb-0">
+              Artesano del cuero vegano y la sastrería militar romántica. Diseñador de las capas icónicas de nuestra última gira europea.
+            </p>
+          </div>
+        </div>
+
+        <!-- Diseñadora 3 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="goth-card text-center p-4">
+            <div class="mb-3 mx-auto" style="width: 120px; height: 120px; border-radius: 50%; overflow: hidden; border: 2px solid var(--crimson-glow);">
+              <img src="assets/images/jewelry_product.jpg" class="w-100 h-100 object-fit-cover" alt="Alquimista">
+            </div>
+            <h5 class="text-light mb-1">Lilith Nocturna</h5>
+            <span class="text-crimson small fw-bold text-uppercase d-block mb-3">Alquimista de Joyería & Reliquias</span>
+            <p class="small text-secondary mb-0">
+              Orfebre especializada en plata envejecida, filigrana de murciélago y gemas oscuras con simbología alquímica.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="goth-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <img src="assets/logo/logo-gothvamp.svg" alt="GothVamp Logo" height="42" class="mb-3">
+          <p class="text-secondary small pe-lg-4">
+            GothVamp es una casa de moda dedicada a perpetuar la belleza del arte gótico, la corsetería victoriana y la estética obscura contemporánea. Diseñamos reliquias de alta costura para quienes abrazan la noche.
+          </p>
+          <div class="d-flex align-items-center gap-2 text-crimson small mt-3">
+            <i class="bi bi-patch-check-fill"></i>
+            <span>Sello Oficial de Autenticidad GothVamp</span>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h5 class="footer-col-title">Exploración Rápida</h5>
+          <div class="row g-2">
+            <div class="col-6">
+              <ul class="footer-links">
+                <li><a href="index.html"><i class="bi bi-chevron-right text-crimson"></i> Inicio</a></li>
+                <li><a href="nosotros.html"><i class="bi bi-chevron-right text-crimson"></i> Quiénes Somos</a></li>
+                <li><a href="productos.html"><i class="bi bi-chevron-right text-crimson"></i> Productos</a></li>
+                <li><a href="servicios.html"><i class="bi bi-chevron-right text-crimson"></i> Pasarela & Podcast</a></li>
+              </ul>
+            </div>
+            <div class="col-6">
+              <ul class="footer-links">
+                <li><a href="blog.html"><i class="bi bi-chevron-right text-crimson"></i> Blog & Guías</a></li>
+                <li><a href="contacto.html"><i class="bi bi-chevron-right text-crimson"></i> Contáctanos</a></li>
+                <li><a href="servicios.html#sastreria"><i class="bi bi-chevron-right text-crimson"></i> Sastrería</a></li>
+                <li><a href="contacto.html#faq"><i class="bi bi-chevron-right text-crimson"></i> Preguntas FAQ</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h5 class="footer-col-title">Contacto & Redes</h5>
+          <p class="text-secondary small mb-3">
+            Comunícate directamente con nuestro aquelarre a través de tus aplicaciones favoritas:
+          </p>
+          <div class="footer-social-icons">
+            <a href="https://instagram.com" target="_blank" class="social-app-btn" title="Instagram" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank" class="social-app-btn" title="TikTok" aria-label="TikTok">
+              <i class="bi bi-tiktok"></i>
+            </a>
+            <a href="https://whatsapp.com" target="_blank" class="social-app-btn" title="WhatsApp Directo" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://discord.com" target="_blank" class="social-app-btn" title="Comunidad Discord" aria-label="Discord">
+              <i class="bi bi-discord"></i>
+            </a>
+            <a href="https://pinterest.com" target="_blank" class="social-app-btn" title="Pinterest Looks" aria-label="Pinterest">
+              <i class="bi bi-pinterest"></i>
+            </a>
+            <a href="https://spotify.com" target="_blank" class="social-app-btn" title="Spotify Podcast" aria-label="Spotify">
+              <i class="bi bi-spotify"></i>
+            </a>
+          </div>
+          <div class="mt-3 text-secondary small">
+            <p class="mb-1"><i class="bi bi-geo-alt-fill text-crimson me-2"></i> Cripta Central: Av. Nocturna 666, Distrito Gótico</p>
+            <p class="mb-0"><i class="bi bi-envelope-at-fill text-crimson me-2"></i> contacto@gothvamp.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">
+          &copy; 2026 <strong>GothVamp</strong>. Todos los derechos reservados. Forjado en las sombras de la alta costura.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="modal fade" id="searchModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content goth-modal">
+        <div class="modal-header goth-modal-header">
+          <h5 class="modal-title font-heading text-light"><i class="bi bi-search text-crimson me-2"></i> Buscar en GothVamp</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="input-group">
+            <input type="text" class="form-control form-goth-control" placeholder="Buscar prendas o manifiesto...">
+            <a href="productos.html" class="btn btn-goth-primary"><i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel" style="background-color: #0d0d12 !important; border-left: 1px solid var(--border-subtle);">
+    <div class="offcanvas-header border-bottom border-secondary border-opacity-25">
+      <h5 class="offcanvas-title font-heading text-light" id="cartOffcanvasLabel"><i class="bi bi-bag text-crimson me-2"></i> Tu Cripta de Compras</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between p-4">
+      <div>
+        <p class="text-secondary small">Prendas seleccionadas para tu ritual de alta costura:</p>
+        <div class="p-3 rounded bg-surface border border-secondary border-opacity-25 mb-3 d-flex align-items-center gap-3">
+          <img src="assets/images/corset_product.jpg" width="55" height="55" class="rounded object-fit-cover" alt="Corsé">
+          <div class="flex-grow-1">
+            <h6 class="mb-0 text-light small fw-bold">Corsé 'Crimson Nocturne'</h6>
+            <span class="text-crimson small fw-bold">$145.00</span>
+          </div>
+          <button class="btn btn-sm text-secondary hover-crimson" onclick="this.parentElement.remove()"><i class="bi bi-trash"></i></button>
+        </div>
+      </div>
+      <div class="border-top border-secondary border-opacity-25 pt-3">
+        <div class="d-flex justify-content-between mb-3">
+          <span class="text-secondary">Subtotal:</span>
+          <span class="text-crimson fw-bold fs-5">$145.00</span>
+        </div>
+        <a href="productos.html" class="btn btn-goth-primary w-100 mb-2">Proceder al Ritual de Pago</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="btn btn-goth-primary rounded-circle position-fixed bottom-0 start-0 m-3 shadow" style="display: none; width: 46px; height: 46px; z-index: 999;" title="Elevarse">
+    <i class="bi bi-chevron-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Indumentaria | GothVamp - Moda Gótica & Corsetería</title>
+  <meta name="description" content="Catálogo exclusivo de ropa gótica, corsés con varillas de acero, capas de terciopelo, botas con plataforma y joyería de plata de GothVamp.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Gothic CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       NAVBAR
+       ========================================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top goth-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/logo/logo-gothvamp.svg" alt="GothVamp Logo" height="48">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGothContent" aria-controls="navbarGothContent" aria-expanded="false" aria-label="Navegación Móvil">
+        <i class="bi bi-list fs-2"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarGothContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nosotros.html">Quiénes Somos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="productos.html">Productos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contáctanos</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <button class="nav-icon-btn" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" title="Buscar">
+            <i class="bi bi-search"></i>
+          </button>
+          <a href="productos.html" class="nav-icon-btn" title="Lista de Deseos">
+            <i class="bi bi-heart"></i>
+          </a>
+          <button class="nav-icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" title="Cripta de Compras">
+            <i class="bi bi-bag"></i>
+            <span class="nav-badge" id="cartBadge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       SUBPAGE HERO
+       ========================================================================== -->
+  <header class="subpage-hero">
+    <div class="container">
+      <span class="section-badge">
+        <i class="bi bi-gem"></i> Armario de las Sombras
+      </span>
+      <h1 class="font-brand text-uppercase mb-3">Catálogo de Indumentaria</h1>
+      <div class="gothic-divider"><i class="bi bi-shield-shaded"></i></div>
+      <p class="lead text-secondary mx-auto" style="max-width: 700px;">
+        Explora nuestra selección de alta costura gótica: corsés reforzados, capas oscuras, calzado de impacto y orfebrería de culto.
+      </p>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       PRODUCT FILTERS & CONTROLS
+       ========================================================================== -->
+  <section class="py-4 bg-surface border-bottom border-dark">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center align-items-center gap-2">
+        <button class="btn btn-goth-primary filter-btn active" data-filter="all">
+          <i class="bi bi-grid-fill me-1"></i> Todos (8)
+        </button>
+        <button class="btn btn-goth-outline filter-btn" data-filter="corses">
+          <i class="bi bi-heart-fill me-1"></i> Corsés
+        </button>
+        <button class="btn btn-goth-outline filter-btn" data-filter="vestidos">
+          <i class="bi bi-person-standing-dress me-1"></i> Vestidos
+        </button>
+        <button class="btn btn-goth-outline filter-btn" data-filter="capas">
+          <i class="bi bi-wind me-1"></i> Capas & Abrigos
+        </button>
+        <button class="btn btn-goth-outline filter-btn" data-filter="calzado">
+          <i class="bi bi-boot-fill me-1"></i> Calzado
+        </button>
+        <button class="btn btn-goth-outline filter-btn" data-filter="joyeria">
+          <i class="bi bi-gem me-1"></i> Joyería
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       GRID DE PRODUCTOS
+       ========================================================================== -->
+  <section class="py-5 bg-void">
+    <div class="container py-4">
+      <div class="row g-4" id="productGrid">
+        
+        <!-- Fila 1 - Columna 1: Corsé Crimson Nocturne -->
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 product-grid-item" data-category="corses">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-badge">Colección Real</span>
+              <img src="assets/images/corset_product.jpg" alt="Corsé Victoriano Crimson Nocturne">
+              <button class="quick-view-btn" data-bs-toggle="modal" data-bs-target="#quickViewModal" 
+                      data-title="Corsé Victoriano 'Crimson Nocturne'"
+                      data-price="$145.00"
+                      data-category="Corsés"
+                      data-desc="Corsé elaborado en terciopelo carmesí con varillas de acero en espiral de alta resistencia. Diseñado para moldear la silueta con broches frontales de filigrana plateada."
+                      data-img="assets/images/corset_product.jpg">
+                <i class="bi bi-eye"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Corsetería</span>
+              <h5 class="product-title">Corsé 'Crimson Nocturne'</h5>
+              <p class="product-desc">Terciopelo borgoña, varillas de acero y bordado guipur francés.</p>
+              <div class="product-footer">
+                <span class="product-price">$145.00</span>
+                <button class="btn btn-goth-primary btn-goth-sm btn-add-cart" 
+                        data-name="Corsé 'Crimson Nocturne'" 
+                        data-price="$145.00" 
+                        data-img="assets/images/corset_product.jpg">
+                  <i class="bi bi-bag-plus"></i> Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 1 - Columna 2: Vestido Vampire Queen -->
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 product-grid-item" data-category="vestidos">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-badge">Alta Costura</span>
+              <img src="assets/images/hero_gothvamp.jpg" alt="Vestido Vampire Queen">
+              <button class="quick-view-btn" data-bs-toggle="modal" data-bs-target="#quickViewModal"
+                      data-title="Vestido 'Vampire Queen'"
+                      data-price="$190.00"
+                      data-category="Vestidos"
+                      data-desc="Vestido de gala victoriana confeccionado en terciopelo y encaje negro de doble caída. Incluye cuello alzado rígido y cola desmontable para desfiles nocturnos."
+                      data-img="assets/images/hero_gothvamp.jpg">
+                <i class="bi bi-eye"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Vestidos de Gala</span>
+              <h5 class="product-title">Vestido 'Vampire Queen'</h5>
+              <p class="product-desc">Terciopelo pesado con mangas transparentes y cuello alzado de encaje.</p>
+              <div class="product-footer">
+                <span class="product-price">$190.00</span>
+                <button class="btn btn-goth-primary btn-goth-sm btn-add-cart"
+                        data-name="Vestido 'Vampire Queen'" 
+                        data-price="$190.00" 
+                        data-img="assets/images/hero_gothvamp.jpg">
+                  <i class="bi bi-bag-plus"></i> Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 1 - Columna 3: Capa con Capucha Midnight Raven -->
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 product-grid-item" data-category="capas">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-badge">Invierno 2026</span>
+              <img src="assets/images/runway_show.jpg" alt="Capa con Capucha Midnight Raven">
+              <button class="quick-view-btn" data-bs-toggle="modal" data-bs-target="#quickViewModal"
+                      data-title="Capa con Capucha 'Midnight Raven'"
+                      data-price="$210.00"
+                      data-category="Capas & Abrigos"
+                      data-desc="Capa larga de lana oscura impermeable con amplia capucha envolvente forrada en satén carmesí y broche de murciélago en peltre envejecido."
+                      data-img="assets/images/runway_show.jpg">
+                <i class="bi bi-eye"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Capas & Abrigos</span>
+              <h5 class="product-title">Capa 'Midnight Raven'</h5>
+              <p class="product-desc">Lana oscura impermeable con forro de satén carmesí y broche de murciélago.</p>
+              <div class="product-footer">
+                <span class="product-price">$210.00</span>
+                <button class="btn btn-goth-primary btn-goth-sm btn-add-cart"
+                        data-name="Capa 'Midnight Raven'" 
+                        data-price="$210.00" 
+                        data-img="assets/images/runway_show.jpg">
+                  <i class="bi bi-bag-plus"></i> Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 1 - Columna 4: Botas de Plataforma Gothic Arch -->
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 product-grid-item" data-category="calzado">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-badge">Top Ventas</span>
+              <img src="assets/images/boots_product.jpg" alt="Botas de Plataforma Gothic Arch">
+              <button class="quick-view-btn" data-bs-toggle="modal" data-bs-target="#quickViewModal"
+                      data-title="Botas de Plataforma 'Gothic Arch'"
+                      data-price="$175.00"
+                      data-category="Calzado"
+                      data-desc="Botas militares con suela tractor de 8cm, hebillas metálicas en forma de alas de murciélago y cadenas de acero desmontables."
+                      data-img="assets/images/boots_product.jpg">
+                <i class="bi bi-eye"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Calzado Alternativo</span>
+              <h5 class="product-title">Botas 'Gothic Arch'</h5>
+              <p class="product-desc">Plataforma de 8cm en cuero vegano con hebillas y cadenas de murciélago.</p>
+              <div class="product-footer">
+                <span class="product-price">$175.00</span>
+                <button class="btn btn-goth-primary btn-goth-sm btn-add-cart"
+                        data-name="Botas 'Gothic Arch'" 
+                        data-price="$175.00" 
+                        data-img="assets/images/boots_product.jpg">
+                  <i class="bi bi-bag-plus"></i> Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 2 - Columna 1: Chaqueta Militar Romántica Lord Byron -->
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 product-grid-item" data-category="capas">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-badge">Edición Limitada</span>
+              <img src="assets/images/runway_show.jpg" alt="Chaqueta Militar Lord Byron">
+              <button class="quick-view-btn" data-bs-toggle="modal" data-bs-target="#quickViewModal"
+                      data-title="Chaqueta Militar 'Lord Byron'"
+                      data-price="$185.00"
+                      data-category="Capas & Abrigos"
+                      data-desc="Levita de corte militar romántico con botonadura doble tallada en bronce oscuro, solapas de terciopelo y ribetes carmesí."
+                      data-img="assets/images/runway_show.jpg">
+                <i class="bi bi-eye"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Sastrería Romántica</span>
+              <h5 class="product-title">Chaqueta 'Lord Byron'</h5>
+              <p class="product-desc">Levita militar con botonadura doble de bronce y solapas de terciopelo.</p>
+              <div class="product-footer">
+                <span class="product-price">$185.00</span>
+                <button class="btn btn-goth-primary btn-goth-sm btn-add-cart"
+                        data-name="Chaqueta 'Lord Byron'" 
+                        data-price="$185.00" 
+                        data-img="assets/images/runway_show.jpg">
+                  <i class="bi bi-bag-plus"></i> Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 2 - Columna 2: Gargantilla Bram Stoker -->
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 product-grid-item" data-category="joyeria">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-badge">Reliquia</span>
+              <img src="assets/images/jewelry_product.jpg" alt="Gargantilla Bram Stoker">
+              <button class="quick-view-btn" data-bs-toggle="modal" data-bs-target="#quickViewModal"
+                      data-title="Gargantilla 'Bram Stoker'"
+                      data-price="$55.00"
+                      data-category="Joyería"
+                      data-desc="Colgante central de murciélago en filigrana de plata envejecida 925 con rubí sintético facetado en corte lágrima."
+                      data-img="assets/images/jewelry_product.jpg">
+                <i class="bi bi-eye"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Joyería Ocultista</span>
+              <h5 class="product-title">Gargantilla 'Bram Stoker'</h5>
+              <p class="product-desc">Plata envejecida 925 con gema central carmesí en talla lágrima.</p>
+              <div class="product-footer">
+                <span class="product-price">$55.00</span>
+                <button class="btn btn-goth-primary btn-goth-sm btn-add-cart"
+                        data-name="Gargantilla 'Bram Stoker'" 
+                        data-price="$55.00" 
+                        data-img="assets/images/jewelry_product.jpg">
+                  <i class="bi bi-bag-plus"></i> Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 2 - Columna 3: Falda de Tul Asimétrica Witching Hour -->
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 product-grid-item" data-category="vestidos">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-badge">Tendencia</span>
+              <img src="assets/images/corset_product.jpg" alt="Falda de Tul Witching Hour">
+              <button class="quick-view-btn" data-bs-toggle="modal" data-bs-target="#quickViewModal"
+                      data-title="Falda Asimétrica 'Witching Hour'"
+                      data-price="$98.00"
+                      data-category="Vestidos"
+                      data-desc="Falda en capas superpuestas de tul desgarrado estilo darkwave con cintura elástica de cuero vegano y forro de algodón suave."
+                      data-img="assets/images/corset_product.jpg">
+                <i class="bi bi-eye"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Faldas & Tul</span>
+              <h5 class="product-title">Falda 'Witching Hour'</h5>
+              <p class="product-desc">Capas de tul negro con corte asimétrico y pretina de cuero sintético.</p>
+              <div class="product-footer">
+                <span class="product-price">$98.00</span>
+                <button class="btn btn-goth-primary btn-goth-sm btn-add-cart"
+                        data-name="Falda 'Witching Hour'" 
+                        data-price="$98.00" 
+                        data-img="assets/images/corset_product.jpg">
+                  <i class="bi bi-bag-plus"></i> Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 2 - Columna 4: Anillo Garra Nosferatu -->
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 product-grid-item" data-category="joyeria">
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <span class="product-badge">Artesanal</span>
+              <img src="assets/images/jewelry_product.jpg" alt="Anillo Garra Nosferatu">
+              <button class="quick-view-btn" data-bs-toggle="modal" data-bs-target="#quickViewModal"
+                      data-title="Anillo Garra 'Nosferatu'"
+                      data-price="$65.00"
+                      data-category="Joyería"
+                      data-desc="Anillo articulado de falange completa en peltre y plata patinada con grabado de escamas de murciélago e incrustación de ónix negro."
+                      data-img="assets/images/jewelry_product.jpg">
+                <i class="bi bi-eye"></i> Vista Rápida
+              </button>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Joyería Ocultista</span>
+              <h5 class="product-title">Anillo Garra 'Nosferatu'</h5>
+              <p class="product-desc">Anillo articulado para el dedo completo con incrustación de ónix negro.</p>
+              <div class="product-footer">
+                <span class="product-price">$65.00</span>
+                <button class="btn btn-goth-primary btn-goth-sm btn-add-cart"
+                        data-name="Anillo Garra 'Nosferatu'" 
+                        data-price="$65.00" 
+                        data-img="assets/images/jewelry_product.jpg">
+                  <i class="bi bi-bag-plus"></i> Añadir
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TABLA DE TALLAS GÓTICAS
+       ========================================================================== -->
+  <section class="py-5 bg-surface border-top border-dark">
+    <div class="container text-center">
+      <h3 class="font-heading mb-3">¿Dudas con tu Talla para Corsés o Botas?</h3>
+      <p class="text-secondary mb-4 mx-auto" style="max-width: 600px;">
+        Nuestros corsés y botas cuentan con patronaje victoriano de alta precisión. Consulta nuestra guía de medidas milimétricas o solicita asesoría personalizada.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="servicios.html#sastreria" class="btn btn-goth-primary">
+          <i class="bi bi-scissors"></i> Solicitar Medidas Personalizadas
+        </a>
+        <a href="contacto.html" class="btn btn-goth-outline">
+          <i class="bi bi-chat-heart"></i> Asesoría de Tallas
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="goth-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <img src="assets/logo/logo-gothvamp.svg" alt="GothVamp Logo" height="42" class="mb-3">
+          <p class="text-secondary small pe-lg-4">
+            GothVamp es una casa de moda dedicada a perpetuar la belleza del arte gótico, la corsetería victoriana y la estética obscura contemporánea. Diseñamos reliquias de alta costura para quienes abrazan la noche.
+          </p>
+          <div class="d-flex align-items-center gap-2 text-crimson small mt-3">
+            <i class="bi bi-patch-check-fill"></i>
+            <span>Sello Oficial de Autenticidad GothVamp</span>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h5 class="footer-col-title">Exploración Rápida</h5>
+          <div class="row g-2">
+            <div class="col-6">
+              <ul class="footer-links">
+                <li><a href="index.html"><i class="bi bi-chevron-right text-crimson"></i> Inicio</a></li>
+                <li><a href="nosotros.html"><i class="bi bi-chevron-right text-crimson"></i> Quiénes Somos</a></li>
+                <li><a href="productos.html"><i class="bi bi-chevron-right text-crimson"></i> Productos</a></li>
+                <li><a href="servicios.html"><i class="bi bi-chevron-right text-crimson"></i> Pasarela & Podcast</a></li>
+              </ul>
+            </div>
+            <div class="col-6">
+              <ul class="footer-links">
+                <li><a href="blog.html"><i class="bi bi-chevron-right text-crimson"></i> Blog & Guías</a></li>
+                <li><a href="contacto.html"><i class="bi bi-chevron-right text-crimson"></i> Contáctanos</a></li>
+                <li><a href="servicios.html#sastreria"><i class="bi bi-chevron-right text-crimson"></i> Sastrería</a></li>
+                <li><a href="contacto.html#faq"><i class="bi bi-chevron-right text-crimson"></i> Preguntas FAQ</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h5 class="footer-col-title">Contacto & Redes</h5>
+          <p class="text-secondary small mb-3">
+            Comunícate directamente con nuestro aquelarre a través de tus aplicaciones favoritas:
+          </p>
+          <div class="footer-social-icons">
+            <a href="https://instagram.com" target="_blank" class="social-app-btn" title="Instagram" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank" class="social-app-btn" title="TikTok" aria-label="TikTok">
+              <i class="bi bi-tiktok"></i>
+            </a>
+            <a href="https://whatsapp.com" target="_blank" class="social-app-btn" title="WhatsApp Directo" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://discord.com" target="_blank" class="social-app-btn" title="Comunidad Discord" aria-label="Discord">
+              <i class="bi bi-discord"></i>
+            </a>
+            <a href="https://pinterest.com" target="_blank" class="social-app-btn" title="Pinterest Looks" aria-label="Pinterest">
+              <i class="bi bi-pinterest"></i>
+            </a>
+            <a href="https://spotify.com" target="_blank" class="social-app-btn" title="Spotify Podcast" aria-label="Spotify">
+              <i class="bi bi-spotify"></i>
+            </a>
+          </div>
+          <div class="mt-3 text-secondary small">
+            <p class="mb-1"><i class="bi bi-geo-alt-fill text-crimson me-2"></i> Cripta Central: Av. Nocturna 666, Distrito Gótico</p>
+            <p class="mb-0"><i class="bi bi-envelope-at-fill text-crimson me-2"></i> contacto@gothvamp.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">
+          &copy; 2026 <strong>GothVamp</strong>. Todos los derechos reservados. Forjado en las sombras de la alta costura.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODALS & TOAST NOTIFICATIONS
+       ========================================================================== -->
+  <!-- Quick View Modal -->
+  <div class="modal fade" id="quickViewModal" tabindex="-1" aria-labelledby="quickViewTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content goth-modal">
+        <div class="modal-header goth-modal-header">
+          <h5 class="modal-title font-heading text-light" id="quickViewTitle">Detalle de Prenda</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+              <img src="" id="quickViewImg" alt="Producto GothVamp" class="img-fluid rounded border border-danger border-opacity-25 w-100 shadow">
+            </div>
+            <div class="col-md-6">
+              <span class="badge bg-danger bg-opacity-25 text-danger mb-2" id="quickViewCategory">Categoría</span>
+              <h3 class="font-heading mb-2 text-crimson" id="quickViewPrice">$0.00</h3>
+              <p class="text-secondary small mb-4" id="quickViewDesc">Descripción de la prenda...</p>
+
+              <!-- Size selector -->
+              <div class="mb-3">
+                <label class="form-goth-label d-block mb-2">Seleccionar Talla:</label>
+                <div class="btn-group w-100" role="group" aria-label="Tallas">
+                  <input type="radio" class="btn-check" name="gothSize" id="sizeXS_prod" value="XS" autocomplete="off">
+                  <label class="btn btn-outline-secondary" for="sizeXS_prod">XS</label>
+
+                  <input type="radio" class="btn-check" name="gothSize" id="sizeS_prod" value="S" autocomplete="off" checked>
+                  <label class="btn btn-outline-secondary" for="sizeS_prod">S</label>
+
+                  <input type="radio" class="btn-check" name="gothSize" id="sizeM_prod" value="M" autocomplete="off">
+                  <label class="btn btn-outline-secondary" for="sizeM_prod">M</label>
+
+                  <input type="radio" class="btn-check" name="gothSize" id="sizeL_prod" value="L" autocomplete="off">
+                  <label class="btn btn-outline-secondary" for="sizeL_prod">L</label>
+
+                  <input type="radio" class="btn-check" name="gothSize" id="sizeXL_prod" value="XL" autocomplete="off">
+                  <label class="btn btn-outline-secondary" for="sizeXL_prod">XL</label>
+                </div>
+              </div>
+
+              <div class="d-grid gap-2 mt-4">
+                <button type="button" class="btn btn-goth-primary" id="quickViewAddBtn">
+                  <i class="bi bi-bag-check-fill"></i> Añadir a la Cripta
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal fade" id="searchModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content goth-modal">
+        <div class="modal-header goth-modal-header">
+          <h5 class="modal-title font-heading text-light"><i class="bi bi-search text-crimson me-2"></i> Buscar en GothVamp</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="input-group">
+            <input type="text" class="form-control form-goth-control" placeholder="Buscar corsé, botas, capas...">
+            <button class="btn btn-goth-primary" type="button"><i class="bi bi-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel" style="background-color: #0d0d12 !important; border-left: 1px solid var(--border-subtle);">
+    <div class="offcanvas-header border-bottom border-secondary border-opacity-25">
+      <h5 class="offcanvas-title font-heading text-light" id="cartOffcanvasLabel"><i class="bi bi-bag text-crimson me-2"></i> Tu Cripta de Compras</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between p-4">
+      <div>
+        <p class="text-secondary small">Prendas seleccionadas para tu ritual de alta costura:</p>
+        <div class="p-3 rounded bg-surface border border-secondary border-opacity-25 mb-3 d-flex align-items-center gap-3">
+          <img src="assets/images/corset_product.jpg" width="55" height="55" class="rounded object-fit-cover" alt="Corsé">
+          <div class="flex-grow-1">
+            <h6 class="mb-0 text-light small fw-bold">Corsé 'Crimson Nocturne'</h6>
+            <span class="text-crimson small fw-bold">$145.00</span>
+          </div>
+          <button class="btn btn-sm text-secondary hover-crimson" onclick="this.parentElement.remove()"><i class="bi bi-trash"></i></button>
+        </div>
+      </div>
+      <div class="border-top border-secondary border-opacity-25 pt-3">
+        <div class="d-flex justify-content-between mb-3">
+          <span class="text-secondary">Subtotal:</span>
+          <span class="text-crimson fw-bold fs-5">$145.00</span>
+        </div>
+        <button class="btn btn-goth-primary w-100 mb-2">Proceder al Ritual de Pago</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+    <div id="cartToast" class="toast goth-toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header bg-dark text-light border-bottom border-danger border-opacity-50">
+        <img src="assets/logo/favicon.svg" width="20" height="20" class="rounded me-2" alt="Bat Icon">
+        <strong class="me-auto text-crimson font-heading">Prenda Añadida</strong>
+        <small class="text-secondary">Ahora</small>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body d-flex align-items-center gap-3">
+        <img src="assets/images/corset_product.jpg" id="toastProductImg" width="45" height="45" class="rounded object-fit-cover border border-danger" alt="Producto">
+        <div>
+          <h6 class="mb-0 text-light small fw-bold" id="toastProductName">Corsé Gótico</h6>
+          <span class="text-crimson small" id="toastProductPrice">$145.00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="btn btn-goth-primary rounded-circle position-fixed bottom-0 start-0 m-3 shadow" style="display: none; width: 46px; height: 46px; z-index: 999;" title="Elevarse">
+    <i class="bi bi-chevron-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

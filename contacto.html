@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos | GothVamp - Cripta Central & Atención Personalizada</title>
+  <meta name="description" content="Ponte en contacto con GothVamp. Formulario de atención directa, ubicación en Google Maps de nuestra Cripta Central, WhatsApp y preguntas frecuentes.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Custom Gothic CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       NAVBAR
+       ========================================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top goth-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/logo/logo-gothvamp.svg" alt="GothVamp Logo" height="48">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGothContent" aria-controls="navbarGothContent" aria-expanded="false" aria-label="Navegación Móvil">
+        <i class="bi bi-list fs-2"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarGothContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nosotros.html">Quiénes Somos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="productos.html">Productos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="servicios.html">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="blog.html">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="contacto.html">Contáctanos</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+          <button class="nav-icon-btn" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" title="Buscar">
+            <i class="bi bi-search"></i>
+          </button>
+          <a href="productos.html" class="nav-icon-btn" title="Lista de Deseos">
+            <i class="bi bi-heart"></i>
+          </a>
+          <button class="nav-icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" title="Cripta de Compras">
+            <i class="bi bi-bag"></i>
+            <span class="nav-badge" id="cartBadge">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================================================
+       SUBPAGE HERO
+       ========================================================================== -->
+  <header class="subpage-hero">
+    <div class="container">
+      <span class="section-badge">
+        <i class="bi bi-send-fill"></i> Invocación & Atención
+      </span>
+      <h1 class="font-brand text-uppercase mb-3">Comunícate con Nosotros</h1>
+      <div class="gothic-divider"><i class="bi bi-envelope-paper-heart"></i></div>
+      <p class="lead text-secondary mx-auto" style="max-width: 700px;">
+        ¿Deseas una prenda personalizada, tienes consultas sobre tallas o deseas agendar una cita en nuestra tienda insignia? Envíanos tu mensaje a la Cripta.
+      </p>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       INFORMACIÓN DIRECTA & FORMULARIO DE CONTACTO
+       ========================================================================== -->
+  <section class="py-5 bg-void">
+    <div class="container py-4">
+      
+      <!-- Info Cards Row -->
+      <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-3">
+          <div class="contact-info-card h-100">
+            <div class="contact-icon-box">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <h5 class="text-light mb-2">Cripta Central</h5>
+            <p class="text-secondary small mb-0">Av. Nocturna 666, Distrito Gótico, Ciudad Histórica.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="contact-info-card h-100">
+            <div class="contact-icon-box">
+              <i class="bi bi-clock-history"></i>
+            </div>
+            <h5 class="text-light mb-2">Horarios Nocturnos</h5>
+            <p class="text-secondary small mb-0">Lunes a Sábado: Crepúsculo a Medianoche (16:00 - 02:00).</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="contact-info-card h-100">
+            <div class="contact-icon-box">
+              <i class="bi bi-whatsapp"></i>
+            </div>
+            <h5 class="text-light mb-2">WhatsApp Directo</h5>
+            <p class="text-secondary small mb-0">+34 912 666 999<br>Atención rápida 24/7 en las sombras.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="contact-info-card h-100">
+            <div class="contact-icon-box">
+              <i class="bi bi-envelope-at-fill"></i>
+            </div>
+            <h5 class="text-light mb-2">Correo Electrónico</h5>
+            <p class="text-secondary small mb-0">contacto@gothvamp.com<br>prensa@gothvamp.com</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Contact Row (Form + Google Maps) -->
+      <div class="row g-5">
+        
+        <!-- Interactive Form Column -->
+        <div class="col-lg-6">
+          <div class="manifesto-box p-4 p-md-5">
+            <span class="section-badge mb-2">
+              <i class="bi bi-pen-fill"></i> Formulario de Contacto
+            </span>
+            <h3 class="font-heading text-light mb-4">Envía tu Mensaje a la Cripta</h3>
+
+            <form id="gothContactForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <!-- Nombre -->
+                <div class="col-md-6">
+                  <label for="contactName" class="form-goth-label">Nombre Completo *</label>
+                  <input type="text" class="form-control form-goth-control" id="contactName" placeholder="Tu nombre o alias..." required>
+                  <div class="invalid-feedback text-crimson small">Por favor ingresa tu nombre.</div>
+                </div>
+
+                <!-- Correo -->
+                <div class="col-md-6">
+                  <label for="contactEmail" class="form-goth-label">Correo Electrónico *</label>
+                  <input type="email" class="form-control form-goth-control" id="contactEmail" placeholder="nombre@ejemplo.com" required>
+                  <div class="invalid-feedback text-crimson small">Ingresa un correo electrónico válido.</div>
+                </div>
+
+                <!-- Asunto Select -->
+                <div class="col-12">
+                  <label for="contactSubject" class="form-goth-label">Motivo de Contacto *</label>
+                  <select class="form-select form-goth-control" id="contactSubject" required>
+                    <option value="" selected disabled>Selecciona el motivo de tu consulta...</option>
+                    <option value="sastreria">Sastrería & Corsetería a Medida</option>
+                    <option value="tallas">Asesoría de Tallas y Ajuste de Silueta</option>
+                    <option value="pedidos">Estado de Pedido o Envío Internacional</option>
+                    <option value="prensa">Prensa, Eventos y Pasarelas</option>
+                    <option value="otro">Otras Invocaciones</option>
+                  </select>
+                  <div class="invalid-feedback text-crimson small">Selecciona una categoría.</div>
+                </div>
+
+                <!-- Textarea con contador -->
+                <div class="col-12">
+                  <div class="d-flex justify-content-between">
+                    <label for="contactMessage" class="form-goth-label">Mensaje / Medidas *</label>
+                    <small class="text-secondary" id="charCounter">0 / 500</small>
+                  </div>
+                  <textarea class="form-control form-goth-control" id="contactMessage" rows="5" maxlength="500" placeholder="Escribe aquí los detalles de tu consulta, medidas de busto/cintura para corsetería o dudas generales..." required></textarea>
+                  <div class="invalid-feedback text-crimson small">El mensaje no puede estar vacío.</div>
+                </div>
+
+                <!-- Checkboxes requeridos y opcionales -->
+                <div class="col-12 mt-3">
+                  <!-- Checkbox 1 (Required) -->
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" value="" id="checkPrivacy" required>
+                    <label class="form-check-label text-secondary small" for="checkPrivacy">
+                      Acepto el <strong class="text-light">Pacto de Privacidad</strong> y consiento el tratamiento confidencial de mis datos. *
+                    </label>
+                    <div class="invalid-feedback text-crimson small">Debes aceptar el pacto de privacidad para continuar.</div>
+                  </div>
+
+                  <!-- Checkbox 2 (Optional) -->
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" value="" id="checkNewsletter" checked>
+                    <label class="form-check-label text-secondary small" for="checkNewsletter">
+                      Deseo suscribirme al <strong class="text-light">Grimorio Mensual</strong> con ofertas exclusivas y lanzamientos de pasarela.
+                    </label>
+                  </div>
+
+                  <!-- Checkbox 3 (Optional) -->
+                  <div class="form-check mb-2">
+                    <input class="form-check-input" type="checkbox" value="" id="checkWhatsApp">
+                    <label class="form-check-label text-secondary small" for="checkWhatsApp">
+                      Prefiero recibir la respuesta de confirmación directamente por <strong class="text-light">WhatsApp</strong>.
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn btn-goth-primary w-100 py-3">
+                    <i class="bi bi-send-fill"></i> Transmitir Mensaje a la Cripta
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Google Maps Column -->
+        <div class="col-lg-6">
+          <div class="d-flex flex-column h-100">
+            <div class="mb-3">
+              <span class="section-badge">
+                <i class="bi bi-map-fill"></i> Santuario Físico
+              </span>
+              <h3 class="font-heading text-light mb-2">Ubicación de Nuestra Tienda Insignia</h3>
+              <p class="text-secondary small mb-0">
+                Visítanos en persona para pruebas de corsetería, desfiles privados y asesoría con nuestros diseñadores.
+              </p>
+            </div>
+
+            <!-- Responsive Dark-Themed Google Maps Iframe -->
+            <div class="map-container flex-grow-1 shadow-lg">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.4158430752187!2d2.1764619766063636!3d41.385063896700094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4a2f8546b5a31%3A0xb35a0f6797db1277!2sBarri%20G%C3%B2tic%2C%20Barcelona%2C%20Spain!5e0!3m2!1ses!2ses!4v1708000000000!5m2!1ses!2ses" 
+                width="100%" 
+                height="100%" 
+                style="border:0; min-height: 420px;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa de Ubicación GothVamp">
+              </iframe>
+            </div>
+
+            <div class="p-3 bg-surface rounded mt-3 border border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+              <div>
+                <span class="text-light fw-bold small d-block">Barrio Gótico Central</span>
+                <small class="text-secondary">Acceso peatonal por callejón de los Candelabros</small>
+              </div>
+              <a href="https://maps.google.com" target="_blank" class="btn btn-goth-outline btn-goth-sm">
+                <i class="bi bi-arrow-up-right-square"></i> Abrir en Maps
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FAQ ACCORDION SECTION
+       ========================================================================== -->
+  <section class="py-5 bg-surface border-top border-dark" id="faq">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <span class="section-badge">
+          <i class="bi bi-question-circle-fill"></i> Dudas Frecuentes
+        </span>
+        <h2 class="font-heading">Preguntas de las Sombras</h2>
+        <div class="gothic-divider"><i class="bi bi-moon-stars"></i></div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="gothFaqAccordion">
+            
+            <!-- Item 1 -->
+            <div class="accordion-item bg-card-dark border-secondary border-opacity-25 mb-3 rounded overflow-hidden">
+              <h2 class="accordion-header" id="headingOne">
+                <button class="accordion-button collapsed bg-card-dark text-light font-heading" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                  ¿Cuánto tiempo toma confeccionar un corsé a medida?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#gothFaqAccordion">
+                <div class="accordion-body text-secondary small">
+                  El proceso de patronaje, corte de varillas de acero, forrado en terciopelo y pruebas artesanales toma entre 7 y 14 días laborables antes de su despacho sellado.
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="accordion-item bg-card-dark border-secondary border-opacity-25 mb-3 rounded overflow-hidden">
+              <h2 class="accordion-header" id="headingTwo">
+                <button class="accordion-button collapsed bg-card-dark text-light font-heading" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                  ¿Hacen envíos internacionales y cómo vienen empacados?
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#gothFaqAccordion">
+                <div class="accordion-body text-secondary small">
+                  Sí, realizamos envíos a todos los países del mundo mediante mensajería express asegurada. El embalaje es completamente discreto por fuera, mientras que por dentro incluye papel de seda negro, sello de lacre rojo y bolsa protectora de satén.
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="accordion-item bg-card-dark border-secondary border-opacity-25 mb-3 rounded overflow-hidden">
+              <h2 class="accordion-header" id="headingThree">
+                <button class="accordion-button collapsed bg-card-dark text-light font-heading" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                  ¿Qué ocurre si la talla del corsé o calzado no es la adecuada?
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#gothFaqAccordion">
+                <div class="accordion-body text-secondary small">
+                  Dispones de 30 días continuos desde la recepción de la prenda para solicitar un cambio de talla sin costo de reacondicionamiento. Nuestro equipo te guiará para encontrar el ajuste anatómico ideal.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER 
+       ========================================================================== -->
+  <footer class="goth-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <img src="assets/logo/logo-gothvamp.svg" alt="GothVamp Logo" height="42" class="mb-3">
+          <p class="text-secondary small pe-lg-4">
+            GothVamp es una casa de moda dedicada a perpetuar la belleza del arte gótico, la corsetería victoriana y la estética obscura contemporánea. Diseñamos reliquias de alta costura para quienes abrazan la noche.
+          </p>
+          <div class="d-flex align-items-center gap-2 text-crimson small mt-3">
+            <i class="bi bi-patch-check-fill"></i>
+            <span>Sello Oficial de Autenticidad GothVamp</span>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h5 class="footer-col-title">Exploración Rápida</h5>
+          <div class="row g-2">
+            <div class="col-6">
+              <ul class="footer-links">
+                <li><a href="index.html"><i class="bi bi-chevron-right text-crimson"></i> Inicio</a></li>
+                <li><a href="nosotros.html"><i class="bi bi-chevron-right text-crimson"></i> Quiénes Somos</a></li>
+                <li><a href="productos.html"><i class="bi bi-chevron-right text-crimson"></i> Productos</a></li>
+                <li><a href="servicios.html"><i class="bi bi-chevron-right text-crimson"></i> Pasarela & Podcast</a></li>
+              </ul>
+            </div>
+            <div class="col-6">
+              <ul class="footer-links">
+                <li><a href="blog.html"><i class="bi bi-chevron-right text-crimson"></i> Blog & Guías</a></li>
+                <li><a href="contacto.html"><i class="bi bi-chevron-right text-crimson"></i> Contáctanos</a></li>
+                <li><a href="servicios.html#sastreria"><i class="bi bi-chevron-right text-crimson"></i> Sastrería</a></li>
+                <li><a href="contacto.html#faq"><i class="bi bi-chevron-right text-crimson"></i> Preguntas FAQ</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h5 class="footer-col-title">Contacto & Redes</h5>
+          <p class="text-secondary small mb-3">
+            Comunícate directamente con nuestro aquelarre a través de tus aplicaciones favoritas:
+          </p>
+          <div class="footer-social-icons">
+            <a href="https://instagram.com" target="_blank" class="social-app-btn" title="Instagram" aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://tiktok.com" target="_blank" class="social-app-btn" title="TikTok" aria-label="TikTok">
+              <i class="bi bi-tiktok"></i>
+            </a>
+            <a href="https://whatsapp.com" target="_blank" class="social-app-btn" title="WhatsApp Directo" aria-label="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://discord.com" target="_blank" class="social-app-btn" title="Comunidad Discord" aria-label="Discord">
+              <i class="bi bi-discord"></i>
+            </a>
+            <a href="https://pinterest.com" target="_blank" class="social-app-btn" title="Pinterest Looks" aria-label="Pinterest">
+              <i class="bi bi-pinterest"></i>
+            </a>
+            <a href="https://spotify.com" target="_blank" class="social-app-btn" title="Spotify Podcast" aria-label="Spotify">
+              <i class="bi bi-spotify"></i>
+            </a>
+          </div>
+          <div class="mt-3 text-secondary small">
+            <p class="mb-1"><i class="bi bi-geo-alt-fill text-crimson me-2"></i> Cripta Central: Av. Nocturna 666, Distrito Gótico</p>
+            <p class="mb-0"><i class="bi bi-envelope-at-fill text-crimson me-2"></i> contacto@gothvamp.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mb-0">
+          &copy; 2026 <strong>GothVamp</strong>. Todos los derechos reservados. Forjado en las sombras de la alta costura.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div class="modal fade" id="searchModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content goth-modal">
+        <div class="modal-header goth-modal-header">
+          <h5 class="modal-title font-heading text-light"><i class="bi bi-search text-crimson me-2"></i> Buscar en GothVamp</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="input-group">
+            <input type="text" class="form-control form-goth-control" placeholder="Buscar corsé, botas, contacto...">
+            <a href="productos.html" class="btn btn-goth-primary"><i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Offcanvas -->
+  <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel" style="background-color: #0d0d12 !important; border-left: 1px solid var(--border-subtle);">
+    <div class="offcanvas-header border-bottom border-secondary border-opacity-25">
+      <h5 class="offcanvas-title font-heading text-light" id="cartOffcanvasLabel"><i class="bi bi-bag text-crimson me-2"></i> Tu Cripta de Compras</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column justify-content-between p-4">
+      <div>
+        <p class="text-secondary small">Prendas seleccionadas para tu ritual de alta costura:</p>
+        <div class="p-3 rounded bg-surface border border-secondary border-opacity-25 mb-3 d-flex align-items-center gap-3">
+          <img src="assets/images/corset_product.jpg" width="55" height="55" class="rounded object-fit-cover" alt="Corsé">
+          <div class="flex-grow-1">
+            <h6 class="mb-0 text-light small fw-bold">Corsé 'Crimson Nocturne'</h6>
+            <span class="text-crimson small fw-bold">$145.00</span>
+          </div>
+          <button class="btn btn-sm text-secondary hover-crimson" onclick="this.parentElement.remove()"><i class="bi bi-trash"></i></button>
+        </div>
+      </div>
+      <div class="border-top border-secondary border-opacity-25 pt-3">
+        <div class="d-flex justify-content-between mb-3">
+          <span class="text-secondary">Subtotal:</span>
+          <span class="text-crimson fw-bold fs-5">$145.00</span>
+        </div>
+        <a href="productos.html" class="btn btn-goth-primary w-100 mb-2">Proceder al Ritual de Pago</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Success Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+    <div id="contactSuccessToast" class="toast goth-toast" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header bg-dark text-light border-bottom border-danger border-opacity-50">
+        <img src="assets/logo/favicon.svg" width="20" height="20" class="rounded me-2" alt="Bat Icon">
+        <strong class="me-auto text-crimson font-heading">Mensaje Transmitido</strong>
+        <small class="text-secondary">Ahora</small>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+      <div class="toast-body">
+        <p class="mb-1 text-light small fw-bold">¡Tu invocación ha llegado a la Cripta!</p>
+        <span class="text-secondary small">Uno de nuestros diseñadores responderá a tu correo o WhatsApp en el transcurso de la noche.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="btn btn-goth-primary rounded-circle position-fixed bottom-0 start-0 m-3 shadow" style="display: none; width: 46px; height: 46px; z-index: 999;" title="Elevarse">
+    <i class="bi bi-chevron-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
